@@ -1,0 +1,12 @@
+Estou desenvolvendo um serviço em Java que consume uma API externa.
+No momento tenho essa classe ApiService com uma constante para armazenar o token de authentificação da API.
+Queria saber como posso armazenar esse token de forma segura usando boas práticas.
+E também preciso de um exemplo de código mostrando como eu posso configurar a minha conexão com a API
+usando esse token. Essa é a estrutura atual do meu código:
+
+public class ApiService {
+    private static final String API_TOKEN = <MEU-TOKEN>;
+    public void conectar() {
+        // TODO: lógica para consumir API
+    }
+}
